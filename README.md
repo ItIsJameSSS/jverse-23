@@ -8,7 +8,7 @@
 
 | | |
 |---|---|
-| 📦 Треков | **16** |
+| 📦 Треков | **179** |
 | 🗂 Основной репозиторий | [ItIsJameSSS/jverse](https://github.com/ItIsJameSSS/jverse) |
 | 🎧 Формат | mp3, имя файла = ID трека |
 
@@ -25,4 +25,4 @@ https://raw.githubusercontent.com/ItIsJameSSS/jverse-23/refs/heads/main/tracks/<
 
 ---
 
-<p align="center"><i>JVerse · часть 23 из 23</i></p>
+<p align="center"><i>JVerse · часть 23 из 31</i></p>
